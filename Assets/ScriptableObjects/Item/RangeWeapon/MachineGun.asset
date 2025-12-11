@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6c2fee6be0dfdb9458d7b09cca8623b8, type: 3}
+  m_Name: MachineGun
+  m_EditorClassIdentifier: 
+  uid: 101005
+  itemName: MachineGun
+  itemDescription: MachineGun
+  itemType: 2
+  hand: 1
+  itemTags:
+  - RangeWeapon
+  - Ranged
+  itemRarity: 0
+  isUnique: 1
+  isStackable: 0
+  coolDownTime: 0.2
+  randomCount: {x: 1, y: 1}
+  itemIcon: {fileID: 21300000, guid: e713fa6769be8884781c361a06c7bc7c, type: 3}
+  itemPrefab: {fileID: 2393274256015646215, guid: 0e223801cf2b25946932cb9af624c7f5,
+    type: 3}
+  idleAnimation: {fileID: 7400000, guid: 657c9a09534f3cd4b9fa528597932387, type: 2}
+  swapAnimation: {fileID: 7400000, guid: a17888d10a5020f4991145da6e89c9cb, type: 2}
+  useAnimations:
+  - {fileID: 7400000, guid: 9d5f2d01c3bb5bf4a9e4fd5dac565636, type: 2}
+  - {fileID: 7400000, guid: dd7813804f83a9749845ffac8b7bc267, type: 2}
+  - {fileID: 7400000, guid: ea639be953e668c469d08b3edcafaa01, type: 2}
+  attackType: 1
+  damage: 10
+  isSplash: 0
+  splashRadius: 0
+  maxAmmo: 100
+  ammoData: {fileID: 11400000, guid: 346c6426d7425944a94f23958faefcd6, type: 2}
+  SoundType: 12

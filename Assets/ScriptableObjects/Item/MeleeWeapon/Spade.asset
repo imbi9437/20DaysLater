@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e38f1a31324c7e14bb4271d8a41192af, type: 3}
+  m_Name: Spade
+  m_EditorClassIdentifier: 
+  uid: 100005
+  itemName: Spade
+  itemDescription: Spade
+  itemType: 1
+  hand: 1
+  itemTags:
+  - MeleeWeapon
+  - Melee
+  itemRarity: 0
+  isUnique: 1
+  isStackable: 0
+  coolDownTime: 2
+  randomCount: {x: 1, y: 1}
+  itemIcon: {fileID: 21300000, guid: b8b889c01259bc34ab43e200d38ca2e7, type: 3}
+  itemPrefab: {fileID: 2228328009671506556, guid: ca6426c4009bd014ab8b56e31a226afa,
+    type: 3}
+  idleAnimation: {fileID: 7400000, guid: d5935667895a5a041be7b1f81f7c5356, type: 2}
+  swapAnimation: {fileID: 7400000, guid: 83815cdd184eb6b45af87910724ad4c7, type: 2}
+  useAnimations:
+  - {fileID: 7400000, guid: 80fefd2f1ed6a9c4cacafc5c3e1a2d69, type: 2}
+  - {fileID: 7400000, guid: e0404da15b14aa34b933c28aef10140f, type: 2}
+  - {fileID: 0}
+  attackType: 0
+  damage: 20
+  isSplash: 1
+  splashRadius: 2

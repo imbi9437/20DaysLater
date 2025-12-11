@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0e9756088b58e0147a0fc32ebf012019, type: 3}
+  m_Name: ScrabBaricade
+  m_EditorClassIdentifier: 
+  uid: 103001
+  itemName: Scrab Baricade
+  itemDescription: Scrab Baricade
+  itemType: 4
+  hand: 1
+  itemTags:
+  - Tools
+  itemRarity: 0
+  isUnique: 0
+  isStackable: 1
+  coolDownTime: 1
+  randomCount: {x: 1, y: 1}
+  itemIcon: {fileID: 21300000, guid: c7041b392a10e924f9f2baa072176b59, type: 3}
+  itemPrefab: {fileID: 6832548082508970460, guid: 840c97f26718bf74f8ae7416313feaeb,
+    type: 3}
+  idleAnimation: {fileID: 7400000, guid: d5935667895a5a041be7b1f81f7c5356, type: 2}
+  swapAnimation: {fileID: 7400000, guid: 83815cdd184eb6b45af87910724ad4c7, type: 2}
+  useAnimations:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  durability: 10
+  effectValue: 20

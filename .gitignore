@@ -97,3 +97,14 @@ InitTestScene*.unity*
 
 # Auto-generated scenes by play mode tests
 /[Aa]ssets/[Ii]nit[Tt]est[Ss]cene*.unity*
+
+#Premium Assets
+/[Aa]ssets/DuNguyn*
+/[Aa]ssets/[Ee]verydayMotionPack*
+/[Aa]ssets/[Ee]xternalAssets*
+/[Aa]ssets/[Ii]mage*
+/[Aa]ssets/[Pp]lugins/[Dd]emigiant*
+/[Aa]ssets/[Pp]lugins/[Ee]asy performant outline*
+/[Aa]ssets/[Pp]lugins/[Rr]ootMotion*
+/[Aa]ssets/[Pp]ro Rifle Pack*
+/[Aa]ssets/[Ss]ound*
